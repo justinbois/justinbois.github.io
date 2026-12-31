@@ -1,142 +1,99 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="content-type" content="text/html;charset=utf-8" />
-  <title>Justin Bois--software</title>
-
-  <link rel="stylesheet" type="text/css" href="styles.css" media="all" />
-  <style type="text/css"></style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Justin Bois | Software</title>
+  <meta name="description" content="Software packages for teaching and research by Justin Bois." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body style="background:#4B4B4B">
-  <div id="wrap">
-    <div id="masthead">
-      <ol id="navlinks">
-        <li><a href="index.html">home</a></li>
-        <li><a href="teaching.html">teaching</a></li>
-        <li class="current">software</li>
-        <li><a href="publications.html">publications</a></li>
-        <li class="last"><a href="about.html">about</a></li>
-      </ol>
+<body>
+  <header class="slate">
+    <div class="wrap">
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">home</a></li>
+          <li><a href="teaching.html">teaching</a></li>
+          <li><a href="software.html" aria-current="page">software</a></li>
+          <li><a href="publications.html">publications</a></li>
+        </ul>
+      </nav>
+
+      <h1>Software</h1>
     </div>
+  </header>
 
-    <div id="secondhead">
-      <p style="font-size:3.0em">Software</p>
-    </div>
+  <main class="wrap">
+    <p class="intro">I have written several software packages for teaching and research purposes.</p>
 
-    <div id="content">
-      <!--
-        dc-stat-think
-        altair-catplot
-        tsplot
-        fish-activity
-        bebi103
-        rdsolver
-        eqtk
-      -->
-
-      <p>I have written several software packages for teaching and research purposes.</p>
-
-      <h1><a href="http://distribution-explorer.github.io/" target="_blank">Distribution Explorer</a></h1>
-      <div class="rightfigure" style="width:340px">
-        <p><a href="http://distribution-explorer.github.io/" target="_blank"><img src="images/dist_expl.png" width="300" alt="dist_expl" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://distribution-explorer.github.io/" target="_blank"><img src="images/dist_expl.png" width="1200" height="557" alt="Gamma distribution PDF and CDF plots with parameter sliders" /></a>
+      <div>
+        <h2><a href="https://distribution-explorer.github.io/" target="_blank">Distribution Explorer</a></h2>
+        <p>Familiarity with probability distributions, the stories behind them, the shapes of the PDFs/PMFs and CDFs, and the syntax for sampling from them with popular software packages are important tools for any data scientist (or scientist for that matter!). I created a web app to quickly reference and explore several named probability distributions.</p>
       </div>
-      <p>Familiarity with probability distributions, the stories behind them, the shapes of the PDF/PMFs and CDFs, and syntax of how to sample out of them with popular software packages are important tools for any data scientist (or scientist for that matter!). I created a web app to quickly reference and explore several named probability distributions.</p>
-      <br />
-      <br />
+    </section>
 
-      <h1><a href="http://eqtk.github.io/" target="_blank">EQTK</a></h1>
-      <div class="rightfigure" style="width:40%">
-        <p><a href="http://eqtk.github.io/" target="_blank"><img src="images/eqtk_logo.png" width="200" alt="EQTK" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://eqtk.github.io/" target="_blank"><img src="images/eqtk_logo.png" width="1200" height="785" alt="EQTK logo" /></a>
+      <div>
+        <h2><a href="https://eqtk.github.io/" target="_blank">EQTK</a></h2>
+        <p>EQTK (EQuilibrium ToolKit) features the first, to my knowledge, globally convergent algorithm for solving the coupled equilibrium problem: Given a solution of chemical species that may undergo a set of chemical reactions with known equilibrium constants, what is the equilibrium concentration of all species, assuming the law of mass action applies?</p>
       </div>
+    </section>
 
-      <p>EQTK (EQuilibrium ToolKit) features the first, to my knowledge, globally convergent algorithm for solving the coupled equilibrium problem: Given a solution of chemical species that may undergo a set of chemical reactions with known equilibrium constants, what is the equilibrium concentration of all species, assuming the law of mass action applies?</p>
-      <br />
-      <br />
-
-      <h1><a href="https://iqplot.github.io/" target="_blank">iqplot</a></h1>
-      <div class="rightfigure" style="width:300px">
-        <p><a href="https://iqplot.github.io/" target="_blank"><img src="images/bokeh-catplot.png" width="250" height="188" alt="iqplot ecdf" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://iqplot.github.io/" target="_blank"><img src="images/bokeh-catplot.png" width="800" height="600" alt="ECDFs with confidence bands for three categories" /></a>
+      <div>
+        <h2><a href="https://iqplot.github.io/" target="_blank">iqplot</a></h2>
+        <p>This package makes plots using <a href="https://bokeh.org" target="_blank">Bokeh</a> of data sets in which exactly one variable is quantitative with arbitrarily many categorical variables. Hence the name "IQ" plot, meaning Roman numeral one quantitative variable. It turns out that many data sets in the biological sciences have this structure. You can use the package to make strip plots (possibly with parallel coordinates), box plots, histograms (with rug plots), and ECDFs.</p>
       </div>
+    </section>
 
-      <br />
-      <p>This package makes plots using <a href="https://bokeh.org" target="_blank">Bokeh</a> of data sets in which exactly one variable is quantitative with arbitrarily many categorical variables. Hence the name "IQ" plot, meaning Roman number one quantitative variable. It turns out that many data sets in the biological sciences have this structure. You can use the package to make strip plots (possible with parallel coordinates), box plots, histograms (with rug plots), and ECDFs.</p>
-      <br />
-      <br />
-      <br />
-
-      <h1><a href="https://serial-dashboard.github.io/" target="_blank">serial-dashboard</a></h1>
-      <div class="rightfigure" style="width:340px">
-        <p><a href="https://serial-dashboard.github.io/" target="_blank"><img src="images/dashboard_in_action.png" width="300" height="184" alt="serial dashboard in action" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://serial-dashboard.github.io/" target="_blank"><img src="images/dashboard_in_action.png" width="1200" height="735" alt="Serial dashboard with a live plot and monitor" /></a>
+      <div>
+        <h2><a href="https://serial-dashboard.github.io/" target="_blank">serial-dashboard</a></h2>
+        <p>This package is a browser-based graphical interface for interacting with devices connected using a serial port. It can be thought of as a much more feature-rich drop-in replacement for the Serial Monitor and Serial Plotter of the <a href="https://www.arduino.cc/en/software" target="_blank">Arduino IDE</a>.</p>
       </div>
+    </section>
 
-      <br />
-      <p>This package is a browser-based graphical interface for interacting with devices connected using a serial port. It can be thought of as a much more feature-rich drop-in replacement of the Serial Monitor and Serial Plotter of the <a href="https://www.arduino.cc/en/software" target="_blank">Arduino IDE</a>.</p>
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
-      <!--
-        <h1><a href="https://github.com/justinbois/altair-catplot" target="_blank">altair-catplot</a></h1>
-        <div class="leftfigure" style="width:300px">
-          <p><a href="https://github.com/justinbois/altair-catplot" target="_blank"><img src="images/altair-catplot.png" width="300" height="188" alt="altair-catplot jitter-box plot" /></a></p>
-        </div>
-
-        <br />
-        <p>The wonderful plotting package <a href="https://altair-viz.github.io" target="_blank">Altair</a> does not currently have a jitter transform or a convenient API for making box plots (though this is coming soon) or ECDFs. To enable this functionality, this package enables convenient generation of plots with a categorical axis using Altair's basic grammar.</p>
-        <br />
-        <br />
-        <br />
-      -->
-
-      <h1><a href="https://bebi103.github.io" target="_blank">bebi103</a></h1>
-      <div class="rightfigure" style="width:300px">
-        <p><a href="https://bebi103.github.io" target="_blank"><img src="images/bebi103.png" width="250" alt="bebi103 package" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://bebi103.github.io" target="_blank"><img src="images/bebi103.png" width="900" height="600" alt="ECDF difference plot of rank statistics" /></a>
+      <div>
+        <h2><a href="https://bebi103.github.io" target="_blank">bebi103</a></h2>
+        <p>I developed a package of useful functions for my BE/Bi 103 ab classes on <a href="https://bebi103a.github.io/" target="_blank">data analysis and frequentist inference</a> and <a href="https://bebi103b.github.io/" target="_blank">Bayesian inference</a> in the biological sciences. The aim is to abstract away some coding details so that the students can focus on the more conceptual aspects of statistical modeling. The package contains utilities for statistical visualizations using <a href="https://bokeh.org" target="_blank">Bokeh</a> and for parsing inputs and outputs to and from <a href="https://mc-stan.org" target="_blank">Stan</a>.</p>
       </div>
+    </section>
 
-      <br />
-      <p>I developed a package of useful functions for my class <a href="http://bebi103.caltech.edu/" target="_blank">BE/Bi 103: Data Analysis in the Biological Sciences</a>. The aim is to abstract away some coding details so that the students can focus on the more conceptual aspects of statistical modeling. The package contains utilities for statistical visualizations using <a href="https://bokeh.pydata.org/en/latest/" target="_blank">Bokeh</a> and for parsing inputs and outputs to and from <a href="https://mc-stan.org" target="_blank">Stan</a>.</p>
-      <br />
-      <br />
-
-      <h1><a href="https://github.com/justinbois/dc_stat_think" target="_blank">dc-stat-think</a></h1>
-      <div class="rightfigure" style="height:250px">
-        <br />
-        <p><a href="https://github.com/justinbois/dc_stat_think" target="_blank"><img src="images/dc-stat-think.png" height="110" alt="dc-stat-think" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://github.com/justinbois/dc_stat_think" target="_blank"><img src="images/dc-stat-think.png" width="1006" height="326" alt="Python session computing a bootstrap confidence interval" /></a>
+      <div>
+        <h2><a href="https://github.com/justinbois/dc_stat_think" target="_blank">dc-stat-think</a></h2>
+        <p>I created three courses for DataCamp, <a href="https://www.datacamp.com/courses/statistical-thinking-in-python-part-1" target="_blank">Statistical Thinking I</a>, <a href="https://www.datacamp.com/courses/statistical-thinking-in-python-part-2" target="_blank">Statistical Thinking II</a>, and <a href="https://www.datacamp.com/courses/case-studies-in-statistical-thinking" target="_blank">Case Studies in Statistical Thinking</a>. This package contains every student-written function from those courses. The functions have been optimized for speed using <a href="http://numba.pydata.org" target="_blank">numba</a>. It contains useful functions for doing statistical analyses based on resampling/bootstrap methods.</p>
       </div>
-      <p>I created three courses for DataCamp, <a href="https://www.datacamp.com/courses/statistical-thinking-in-python-part-1" target="_blank">Statistical Thinking I</a>, <a href="https://www.datacamp.com/courses/statistical-thinking-in-python-part-2" target="_blank">Statistical Thinking II</a>, and <a href="https://www.datacamp.com/courses/case-studies-in-statistical-thinking" target="_blank">Case Studies in Statistical Thinking</a>). This package contains every student-written function from those courses. The functions have been optimized for speed using <a href="http://numba.pydata.org" target="_blank">numba</a>. It contains useful functions for doing statistical analyses based on resampling/bootstrap methods.</p>
-      <br />
-      <br />
+    </section>
 
-      <h1><a href="https://github.com/justinbois/rdsolver" target="_blank">rdsolver</a></h1>
-      <div class="rightfigure" style="width:40%">
-        <p><a href="https://github.com/justinbois/rdsolver" target="_blank"><img src="images/rdsolver.png" height="200" alt="rdsolver package" /></a></p>
+    <section class="package">
+      <a class="figure" href="https://github.com/justinbois/rdsolver" target="_blank"><img src="images/rdsolver.png" width="674" height="740" alt="Labyrinth pattern from a reaction-diffusion simulation" /></a>
+      <div>
+        <h2><a href="https://github.com/justinbois/rdsolver" target="_blank">rdsolver</a></h2>
+        <p>This package solves reaction-diffusion equations in two dimensions. To deal with the stiffness of these problems, this package employs implicit-explicit methods with variable time steps (VS-IMEX). It also features some interpolation and visualization tools for the results.</p>
       </div>
+    </section>
 
-      <br />
-      <br />
-      <p>This package solves reaction-diffusion equations in two dimensions. To deal with the stiffness of these problems, this package employs implicit-explicit methods with variable time steps (VS-IMEX). It also features some interpolation and visualization tools for the results.</p>
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
-
-      <h1><a href="http://nupack.org" target="_blank">NUPACK</a></h1>
-      <div class="rightfigure" style="width:350px">
-        <p><a href="http://nupack.org/" target="_blank"><img src="images/nupack.png" width="300" alt="NUPACK" /></a></p>
+    <section class="package">
+      <a class="figure" href="http://nupack.org" target="_blank"><img src="images/nupack.png" width="1200" height="515" alt="NUPACK logo" /></a>
+      <div>
+        <h2><a href="http://nupack.org" target="_blank">NUPACK</a></h2>
+        <p>I was an early developer of NUPACK (NUcleic acid PACKage), a suite for analysis and design of nucleic acid structures, devices, and systems.</p>
       </div>
+    </section>
+  </main>
 
-      <br />
-      <br />
-      <p>I was an early developer of NUPACK (NUcleic acid PACKage), a suite for analysis and design of nucleic acid structures, devices, and systems.</p>
-      <br />
-    </div>
-
-    <div id="footer">
-      <p>Last updated: December 30, 2026</p>
-    </div>
-  </div> <!-- end of wrap div -->
+  <footer class="site-footer wrap">
+    <p>Last updated: December 30, 2026</p>
+  </footer>
 </body>
 </html>
